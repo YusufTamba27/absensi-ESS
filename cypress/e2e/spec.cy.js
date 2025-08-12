@@ -6,4 +6,5 @@ describe('template spec', () => {
     cy.get('#password').type('bfi271119975050')
     cy.get(':nth-child(6) > .w-full').click()
   })
+  
 })
